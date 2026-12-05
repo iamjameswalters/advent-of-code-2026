@@ -1,11 +1,13 @@
+from pathlib import Path
 from math import prod
 from collections import Counter
 
+input_path = Path(__file__).parents[1] / 'input.txt'
 
 def solution():
     count = Counter()
 
-    with open("input.txt", "r") as input:
+    with open(input_path, "r") as input:
         for line in input:
             value = line.strip("\n")
             count[value] += 1
